@@ -1,0 +1,2 @@
+# _pestsDetection_yolov11
+基于yolov11网络的害虫识别
